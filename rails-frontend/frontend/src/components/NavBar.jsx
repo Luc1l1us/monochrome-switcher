@@ -55,6 +55,9 @@ export default function NavBar({setSelectedPanel, onClick}) {
                     <button className="nav-button" onClick={() => setSelectedPanel("history")}>
                         <CountdownTimerIcon/> History
                     </button>
+                    <button className="nav-button" onClick={() => setSelectedPanel("history")}>
+                        <img src={icons.perplexity}/> Perplexity
+                    </button>
                 </div>
                 <div className='bottom-nav'>
                     <button className="nav-button" onClick={() => setSelectedPanel("settings")}>
