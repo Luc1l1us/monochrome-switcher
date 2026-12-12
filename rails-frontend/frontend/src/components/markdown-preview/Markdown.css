@@ -88,9 +88,24 @@
 }
 
 .inputcombo {
+  display: flex;
   position: relative;
   box-sizing: border-box;
   min-width: 0;
+}
+
+.addFile {
+  display: flex;
+  align-self: center;
+  background: transparent /* var(--border-color) */;
+  height: 100;
+  margin-left: 5px;
+  border: none;
+  color: white;
+}
+
+.addFile:hover {
+  background-color: var(--accent-hover-color);
 }
 
 .TabsList {

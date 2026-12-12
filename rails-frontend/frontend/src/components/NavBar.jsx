@@ -1,8 +1,8 @@
 import * as icons from "../../../../icons"
 import { useState, useEffect, useCallback } from "react";
-import { ListChats, ListRecentChats } from "../../wailsjs/go/main/App";
+import { ListRecentChats } from "../../wailsjs/go/main/App";
 import Accordionaiselection from "./ai-selection-chats/AccordionAISelection";
-import { HomeIcon, CountdownTimerIcon, MixerHorizontalIcon } from "@radix-ui/react-icons";
+import { HomeIcon, CountdownTimerIcon, MixerHorizontalIcon, FileTextIcon } from "@radix-ui/react-icons";
 import { EventsOn } from "../../wailsjs/runtime/runtime";
 export default function NavBar({setSelectedPanel, onClick}) {
     const [chats, setChats] = useState([]);
@@ -56,7 +56,7 @@ export default function NavBar({setSelectedPanel, onClick}) {
                         <CountdownTimerIcon/> History
                     </button>
                     <button className="nav-button" onClick={() => setSelectedPanel("history")}>
-                        <img src={icons.perplexity}/> Perplexity
+                        {/* <img src={icons.perplexity} id="gemini-icon"/> */} <FileTextIcon/> Perplexity
                     </button>
                 </div>
                 <div className='bottom-nav'>

@@ -1,4 +1,4 @@
-import { ArrowUpIcon, PauseIcon, CircleBackslashIcon } from "@radix-ui/react-icons";
+import { ArrowUpIcon, PauseIcon, CircleBackslashIcon, FilePlusIcon } from "@radix-ui/react-icons";
 import {useEffect, useRef} from 'react';
 import Tip from "../tooltip/Tooltip";
 import "./Markdown.css"
@@ -23,6 +23,12 @@ export default function PromptInput({prompt, selected, updatePrompt, handleKeyDo
     return (
         <div id="user-input" className="input-box">
                 <div className="inputcombo">
+                    <button className="addFile">
+                        <Tip
+                            text={"Add file for RAG"}>
+                            <FilePlusIcon className="icon"/> 
+                        </Tip>
+                    </button>
                     <textarea
                         ref={textareaRef}
                         value={prompt}
@@ -56,6 +62,7 @@ export default function PromptInput({prompt, selected, updatePrompt, handleKeyDo
                         </Tip>
                     )}
                     </button>
+                    
                 </div>
         </div>
     )

@@ -2,7 +2,7 @@ import MessageBubble from './MessageBubble';
 import * as icons from "../../../../icons"
 
 function MessengerContainer({conversation, provider, isLoading}) {
-    console.log("isLoading state is:", isLoading)
+    //console.log("isLoading state is:", isLoading)
     return (
     <div id='Messenger-container'>
         <div id="OutputBox">
